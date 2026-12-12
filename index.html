@@ -1,1 +1,276 @@
 
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Porta-voz2 — Design gráfico, comunicação visual e multimédia.">
+  <title>Porta-voz2 | Creative Portfolio</title>
+  <style>
+    :root {
+      --navy: #10243d;
+      --gold: #d4af37;
+      --white: #ffffff;
+      --light: #f4f6f9;
+      --text: #273449;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: Arial, sans-serif;
+      color: var(--text);
+      line-height: 1.6;
+      background: var(--white);
+    }
+
+    header {
+      background: var(--navy);
+      color: white;
+      padding: 20px 7%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+
+    .brand {
+      font-size: 22px;
+      font-weight: bold;
+      letter-spacing: 2px;
+    }
+
+    .brand span { color: var(--gold); }
+
+    nav { display: flex; gap: 20px; flex-wrap: wrap; }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-size: 14px;
+    }
+
+    nav a:hover { color: var(--gold); }
+
+    .hero {
+      background: linear-gradient(135deg, #10243d, #1c3858);
+      color: white;
+      padding: 100px 7%;
+      text-align: center;
+    }
+
+    .hero .tag {
+      color: var(--gold);
+      letter-spacing: 3px;
+      font-size: 12px;
+      font-weight: bold;
+    }
+
+    .hero h1 {
+      font-size: clamp(34px, 6vw, 58px);
+      line-height: 1.15;
+      margin: 20px auto;
+      max-width: 850px;
+    }
+
+    .hero p {
+      max-width: 650px;
+      margin: 0 auto 30px;
+      color: #e1e8f0;
+    }
+
+    .btn {
+      display: inline-block;
+      background: var(--gold);
+      color: var(--navy);
+      padding: 13px 25px;
+      border-radius: 4px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    section { padding: 70px 7%; }
+
+    .section-title {
+      text-align: center;
+      color: var(--navy);
+      font-size: 30px;
+      margin-bottom: 12px;
+    }
+
+    .section-intro {
+      text-align: center;
+      max-width: 650px;
+      margin: 0 auto 40px;
+      color: #657184;
+    }
+
+    .about {
+      background: var(--light);
+      text-align: center;
+    }
+
+    .about p {
+      max-width: 800px;
+      margin: auto;
+    }
+
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 20px;
+    }
+
+    .service {
+      padding: 25px;
+      border: 1px solid #e4e8ee;
+      border-radius: 8px;
+      background: white;
+    }
+
+    .service h3 {
+      color: var(--navy);
+      margin-bottom: 10px;
+    }
+
+    .service p { color: #657184; font-size: 14px; }
+
+    .portfolio {
+      background: var(--light);
+    }
+
+    .portfolio-note {
+      max-width: 700px;
+      margin: auto;
+      text-align: center;
+      padding: 25px;
+      border: 1px dashed #b7c0cc;
+      border-radius: 8px;
+      color: #657184;
+    }
+
+    .contact {
+      background: var(--navy);
+      color: white;
+      text-align: center;
+    }
+
+    .contact h2 { color: white; }
+
+    .contact p {
+      margin: 15px auto 25px;
+      color: #e1e8f0;
+    }
+
+    footer {
+      background: #091729;
+      color: #cbd3df;
+      text-align: center;
+      padding: 25px 7%;
+      font-size: 13px;
+    }
+
+    footer span { color: var(--gold); }
+
+    @media (max-width: 600px) {
+      header { justify-content: center; text-align: center; }
+      nav { justify-content: center; gap: 14px; }
+      .hero { padding: 75px 6%; }
+      section { padding: 55px 6%; }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <div class="brand">PORTA-VOZ<span>2</span></div>
+  <nav>
+    <a href="#inicio">Início</a>
+    <a href="#sobre">Sobre</a>
+    <a href="#servicos">Serviços</a>
+    <a href="#portfolio">Portfólio</a>
+    <a href="#contactos">Contactos</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero" id="inicio">
+    <div class="tag">CREATIVE PORTFOLIO</div>
+    <h1>Tornamos o invisível visível.</h1>
+    <p>
+      Transformamos ideias em soluções visuais através
+      do design gráfico, comunicação visual e multimédia.
+    </p>
+    <a class="btn" href="#portfolio">Explorar portfólio</a>
+  </section>
+
+  <section class="about" id="sobre">
+    <h2 class="section-title">Sobre a Porta-voz2</h2>
+    <p>
+      A Porta-voz2 é uma marca criativa dedicada à comunicação
+      visual e produção de conteúdos digitais. O nosso propósito
+      é transformar ideias em experiências visuais claras,
+      criativas e profissionais.
+    </p>
+  </section>
+
+  <section id="servicos">
+    <h2 class="section-title">Nossas especialidades</h2>
+    <p class="section-intro">
+      Soluções criativas para marcas, empresas e empreendedores.
+    </p>
+
+    <div class="services">
+      <article class="service">
+        <h3>Design Gráfico</h3>
+        <p>Flyers, cartazes, panfletos e materiais publicitários.</p>
+      </article>
+
+      <article class="service">
+        <h3>Identidade Visual</h3>
+        <p>Logótipos, elementos gráficos e apresentação de marcas.</p>
+      </article>
+
+      <article class="service">
+        <h3>Edição de Vídeo</h3>
+        <p>Edição e composição de conteúdos audiovisuais.</p>
+      </article>
+
+      <article class="service">
+        <h3>Marketing Digital</h3>
+        <p>Conteúdos visuais e comunicação para plataformas digitais.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="portfolio" id="portfolio">
+    <h2 class="section-title">Nosso portfólio</h2>
+    <p class="section-intro">
+      Conheça os projectos e soluções criativas da Porta-voz2.
+    </p>
+    <div class="portfolio-note">
+      <strong>Em construção</strong>
+      <p>
+        Estamos a preparar a nossa galeria de trabalhos.
+        Em breve, poderá explorar os nossos projectos nesta página.
+      </p>
+    </div>
+  </section>
+
+  <section class="contact" id="contactos">
+    <h2>Vamos criar algo extraordinário?</h2>
+    <p>Entre em contacto com a Porta-voz2 e apresente a sua ideia.</p>
+    <a class="btn" href="https://porta-voz2.com">Visitar website oficial</a>
+  </section>
+</main>
+
+<footer>
+  <p><span>PORTA-VOZ2</span> — Tornar o invisível visível.</p>
+  <p>© 2026 Porta-voz2. Todos os direitos reservados.</p>
+</footer>
+
+</body>
+</html>
+
